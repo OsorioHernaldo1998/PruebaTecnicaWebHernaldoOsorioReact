@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Requisitos
+Node.js (recomendado: 18+)
+npm (viene con Node)
 
-## Getting Started
+1) instalacion de dependencias
+npm install
 
-First, run the development server:
+2) Levantar el mock (API / “base de datos”)
+El proyecto consume servicios simulados. Debes levantar el mock antes de usar la app.
 
-```bash
+https://github.com/lafise/mobile-frontend-challenge-mock
+
+Ejecuta el mock server (elige el script que exista en tu package.json): 
+npm run mock
+npm run json-server
+
+3) Ejecutar el proyecto en modo desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4) Notas importantes
+Si la app no muestra datos, normalmente es porque el mock no está corriendo o la URL/puerto no coincide.
+Si cambias rutas de páginas, recuerda que en Next.js (pages router) la ruta depende del nombre del archivo dentro de pages/.
+Para imágenes/iconos en public/, se usan rutas absolutas: src="/transactions.svg".

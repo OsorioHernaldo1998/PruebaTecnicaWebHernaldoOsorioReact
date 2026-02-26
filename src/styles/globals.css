@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.bg-gradient-lafise1 {
+  background: linear-gradient(126.07deg, #00593B 28.93%, #096C4B 91.51%);
+}
